@@ -2,7 +2,7 @@
 title: "【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】"
 tags: [paper, recursive-self-improvement, evolutionary-search, coding-agent, status-inbox]
 concepts: ["[[Recursive self-improvement]]", "[[Evolutionary program search]]", "[[Meta-optimization]]", "[[Open-ended search]]"]
-papers: ["[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Recursive Self-Improvement in AI：From Bounded Self-Refinement to Autonomous Research Loops】]]", "[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【AlphaEvolve：A coding agent for scientific and algorithmic discovery】]]"]
+papers: ["[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Recursive Self-Improvement in AI：From Bounded Self-Refinement to Autonomous Research Loops】]]", "[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【AlphaEvolve：A coding agent for scientific and algorithmic discovery】]]", "[[【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】]]", "[[【Harness²：Recursive Agent Harnessing for an Open World】]]", "[[【Self-Improvement Memory Enables Continual Recursive Self-Improvement】]]", "[[【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】]]"]
 ---
 
 # 【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】
@@ -387,3 +387,11 @@ DGM 的實際貢獻，是把「修改自己」作為 coding task，並透過累�
 ### 相關論文：AlphaEvolve
 
 - [[【AlphaEvolve：A coding agent for scientific and algorithmic discovery】]]：對照目標程式／搜尋器的演化、多樣候選記憶與精確驗證；不把不同任務分數解讀成同設定優劣比較。
+
+
+### 延伸閱讀：代理外框的持續改良
+
+- [【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】](https://hackmd.io/@Yuan1108/SkqzASNxme)
+- [【Harness²：Recursive Agent Harnessing for an Open World】](https://hackmd.io/@Yuan1108/rkWQCH4lmx)
+- [【Self-Improvement Memory Enables Continual Recursive Self-Improvement】](https://hackmd.io/@Yuan1108/rJ_XAHVlXx)
+- [【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】](https://hackmd.io/@Yuan1108/H1gNRSVlQx)

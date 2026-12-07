@@ -2,7 +2,7 @@
 title: "Prompt optimization"
 tags: [concept, llm]
 aliases: ["提示詞優化", "自動提示詞優化"]
-papers: ["[[【Optimizing generative AI by backpropagating language model feedback】]]"]
+papers: ["[[【Optimizing generative AI by backpropagating language model feedback】]]", "[[【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】]]"]
 related: ["[[LLM-as-a-judge]]", "[[Chain-of-thought prompting]]", "[[Backpropagation]]"]
 ---
 
@@ -29,3 +29,8 @@ related: ["[[LLM-as-a-judge]]", "[[Chain-of-thought prompting]]", "[[Backpropaga
 
 ## 相關概念
 [[LLM-as-a-judge]]、[[Chain-of-thought prompting]]、[[Backpropagation]]
+
+
+### 本批相關研究
+
+- [[【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】]]：[guard 筆記動畫](https://hackmd.io/@Yuan1108/H1gNRSVlQx)。

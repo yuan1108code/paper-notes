@@ -40,3 +40,10 @@
 - `<年>-<第一作者>-<關鍵字>.md`：論文筆記；`.vN.md` 為改版前的舊版
 - `assets/`：從 PDF 擷取的圖
 - `.hackmd-ids.json`、`.hackmd-sync-state.json`：同步工具用的對照表
+
+## Agent harness 持續改良研究
+
+- [【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】](2026-Xia-RRSI.md) · [互動動畫](https://papers.poyuanchu.com/2026-xia-rrsi/)
+- [【Harness²：Recursive Agent Harnessing for an Open World】](2026-Xu-Harness2.md) · [互動動畫](https://papers.poyuanchu.com/2026-xu-harness2/)
+- [【Self-Improvement Memory Enables Continual Recursive Self-Improvement】](2026-Yu-SIM-CRSI.md) · [互動動畫](https://papers.poyuanchu.com/2026-yu-sim-crsi/)
+- [【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】](2026-Zhang-GUARD.md) · [互動動畫](https://papers.poyuanchu.com/2026-zhang-guard/)

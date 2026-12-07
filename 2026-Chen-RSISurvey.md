@@ -2,7 +2,7 @@
 title: "【Recursive Self-Improvement in AI：From Bounded Self-Refinement to Autonomous Research Loops】"
 tags: [paper, artificial-intelligence, recursive-self-improvement, agents, survey, status-inbox]
 concepts: ["[[Recursive self-improvement]]", "[[Test-time training]]", "[[LLM-as-a-judge]]", "[[Reward model]]", "[[Agent memory]]"]
-papers: ["[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【Optimizing generative AI by backpropagating language model feedback】]]", "[[【LLM-SR：Scientific Equation Discovery via Programming with Large Language Models】]]", "[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】]]"]
+papers: ["[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【Optimizing generative AI by backpropagating language model feedback】]]", "[[【LLM-SR：Scientific Equation Discovery via Programming with Large Language Models】]]", "[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】]]", "[[【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】]]", "[[【Harness²：Recursive Agent Harnessing for an Open World】]]", "[[【Self-Improvement Memory Enables Continual Recursive Self-Improvement】]]", "[[【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】]]"]
 arxiv: "2607.07663v2"
 ---
 
@@ -403,3 +403,11 @@ A-Evolve-Training 特別值得注意：調查記錄它察覺開發指標與外�
 ### 相關論文：DGM
 
 - [[【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】]]：對照累積版本 archive、改進者本身的演化，以及固定外部評估與安全邊界。
+
+
+### 延伸閱讀：代理外框的持續改良
+
+- [【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】](https://hackmd.io/@Yuan1108/SkqzASNxme)
+- [【Harness²：Recursive Agent Harnessing for an Open World】](https://hackmd.io/@Yuan1108/rkWQCH4lmx)
+- [【Self-Improvement Memory Enables Continual Recursive Self-Improvement】](https://hackmd.io/@Yuan1108/rJ_XAHVlXx)
+- [【GUARD：Stabilizing Recursive Self-Improvement with Regret Guidance】](https://hackmd.io/@Yuan1108/H1gNRSVlQx)

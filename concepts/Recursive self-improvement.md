@@ -2,7 +2,7 @@
 title: "Recursive self-improvement"
 tags: [concept, llm, self-improvement]
 aliases: ["遞迴自我改良", "RSI", "遞迴自我改善"]
-papers: ["[[【Recursive Self-Improvement in AI：From Bounded Self-Refinement to Autonomous Research Loops】]]", "[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】]]", "[[【AlphaEvolve：A coding agent for scientific and algorithmic discovery】]]"]
+papers: ["[[【Recursive Self-Improvement in AI：From Bounded Self-Refinement to Autonomous Research Loops】]]", "[[【Dream-RSI：Recursive Self-Improvement through Evolving Worlds】]]", "[[【Self-Taught Optimizer (STOP)：Recursively Self-Improving Code Generation】]]", "[[【Darwin Gödel Machine：Open-Ended Evolution of Self-Improving Agents】]]", "[[【AlphaEvolve：A coding agent for scientific and algorithmic discovery】]]", "[[【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】]]", "[[【Harness²：Recursive Agent Harnessing for an Open World】]]"]
 related: ["[[Agent memory]]", "[[LLM-as-a-judge]]", "[[Reward model]]", "[[Test-time training]]"]
 ---
 
@@ -63,3 +63,8 @@ AlphaEvolve會演化目標程式與部分meta-prompts，沒有展示搜尋迴圈
 ## 相關概念
 
 [[Agent memory|代理人記憶]]、[[LLM-as-a-judge|模型評審]]、[[Reward model|獎勵模型]]、[[Test-time training|測試時訓練]]
+
+### 本批相關研究
+
+- [[【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】]]：[rrsi 筆記動畫](https://hackmd.io/@Yuan1108/SkqzASNxme)。
+- [[【Harness²：Recursive Agent Harnessing for an Open World】]]：[harness2 筆記動畫](https://hackmd.io/@Yuan1108/rkWQCH4lmx)。
