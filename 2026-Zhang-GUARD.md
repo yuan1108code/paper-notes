@@ -32,7 +32,7 @@ papers: ["[[【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses�
 
 Harness 是包住語言模型的操作系統：提示詞、工具規則、技能檔、記憶與流程控制。同一個模型是否先查 ID 再寫入、工具失敗後是否修正正確欄位，都受這一層影響。遞迴自我改進（recursive self-improvement，RSI）把執行經驗轉成持久修改，下一輪再用更新後的手冊工作。
 
-這和微調不同：GUARD 凍結基礎模型，只編輯可讀的 Markdown playbook，裡面可以包含 SKILL.md、MEMORY.md 與送出前檢查。對只能透過 API 使用的模型，這比更新權重容易部署、檢查與回復。
+這和微調不同：GUARD 凍結基礎模型，只編輯可讀的 Markdown playbook，裡面可以包含 `SKILL.md`、`MEMORY.md` 與送出前檢查。對只能透過 API 使用的模型，這比更新權重容易部署、檢查與回復。
 
 ### 1.2 自我更新有三種常見失敗
 
