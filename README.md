@@ -43,6 +43,8 @@
 
 ## Agent harness 持續改良研究
 
+- [【Freehand：The Bitter Lesson Comes to Agent Harnesses】](2026-Zeng-Freehand.md) · [互動動畫](https://papers.poyuanchu.com/2026-zeng-freehand/)
+
 - [【RRSI：Regularized Recursive Self-Improvement of Agent Harnesses】](2026-Xia-RRSI.md) · [互動動畫](https://papers.poyuanchu.com/2026-xia-rrsi/)
 - [【Harness²：Recursive Agent Harnessing for an Open World】](2026-Xu-Harness2.md) · [互動動畫](https://papers.poyuanchu.com/2026-xu-harness2/)
 - [【Self-Improvement Memory Enables Continual Recursive Self-Improvement】](2026-Yu-SIM-CRSI.md) · [互動動畫](https://papers.poyuanchu.com/2026-yu-sim-crsi/)
